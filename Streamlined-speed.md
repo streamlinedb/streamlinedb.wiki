@@ -17,6 +17,6 @@ StrimLineDB’s internal architecture is built for lightning-fast data retrieval
 
 **Advanced Columnar Engine:** Similar to high-performance analytical databases like ClickHouse, StrimLineDB uses a columnar storage model. However, its engine is arguably even more efficient due to its specialized, read-only focus.
 
-Bit-Packing and Columnar Indexing: Through aggressive bit-packing, data is stored in the most compact form possible. When combined with special columnar indexes, this allows the engine to scan and filter data at memory speed, often without decompressing the full dataset.
+**Bit-Packing and Columnar Indexing:** Through aggressive bit-packing, data is stored in the most compact form possible. When combined with special columnar indexes, this allows the engine to scan and filter data at memory speed, often without decompressing the full dataset.
 
 Simplified Read-Only Design: The engine is exclusively tailored for read operations. This radically simplifies its internal logic, eliminating the complexities and performance overhead of transactions, locks, and write validations that slow down traditional databases. The result is a streamlined, purpose-built engine that does one thing perfectly: read data at astonishing speed.
