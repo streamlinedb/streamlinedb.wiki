@@ -4,7 +4,7 @@ Unlock the full potential of your data with StreamLineDB. Our high-performance e
 ### Flexible Integration Options for Your Tech Stack
 We provide native tools to make integration smooth and straightforward, allowing your developers to work in their preferred environment.
 
-### PHP Extension: 
+**PHP Extension:**
 Easily power your web applications and e-commerce platforms. Our dedicated PHP extension allows your server-side code to read .sldb files with maximum speed and efficiency, ensuring fast page loads and a great user experience.
 
 ### Java Library:
