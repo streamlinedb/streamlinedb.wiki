@@ -1,4 +1,4 @@
-## Seamlessly Integrate StrimLineDB into Any Project
+## Seamlessly Integrate StreamLineDB into Any Project
 Unlock the full potential of your data with StreamLineDB. Our high-performance engine and compact .sldb file format are designed for effortless integration across any platform, whether you're building a dynamic website, a high-traffic e-commerce store, or a responsive mobile application.
 
 ### Flexible Integration Options for Your Tech Stack
